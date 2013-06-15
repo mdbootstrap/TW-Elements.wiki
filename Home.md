@@ -1,1 +1,4 @@
-Welcome to the perfect-scrollbar wiki!
+Documentations
+==============
+
+Click 'Pages' to show the pages in this Wiki.
