@@ -1,4 +1,4 @@
 Documentations
 ==============
 
-Click 'Pages' to show the pages in this Wiki.
+Click 'Pages' to see the pages in this Wiki.
