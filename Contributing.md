@@ -5,7 +5,7 @@ First of all, thank you very much for your contribution!
 
 This document will introduce something you should know before making some contributions to **perfect-scrollbar**. I'll try to explain as easy as possible. If there are something missed or not well-documented, please let me know.
 
-Email: noraesae@yuiazu.net
+Email: me@noraesae.net
 
 ## Directory Structure
 Please don't edit files in the `min` subdirectory as they are generated via Grunt. You'll find source code in the `src` subdirectory!
