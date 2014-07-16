@@ -67,4 +67,4 @@ The process looks somewhat difficult, but it's necessary to avoid maintanance is
 
 If there is any opinion or question, please feel free to contact me.
 
-Email: noraesae@yuiazu.net
+Email: me@noraesae.net
