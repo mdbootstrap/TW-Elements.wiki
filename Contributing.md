@@ -1,7 +1,7 @@
 # Contributing
 
 ## Introduction
-First of all, thank you very much for your contribution!
+First of all, thank you in advance for your contribution!
 
 This document will introduce something you should know before making some contributions to **perfect-scrollbar**. I'll try to explain as easy as possible. If there are something missed or not well-documented, please let me know.
 
