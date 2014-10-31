@@ -36,15 +36,18 @@ Assuming that you don't see any red, you're ready to go.
 
 You can use `grunt lint` command to lint the source files. If there're warnings with the command, it means that there are something that don't fit into the conventions. Please modify the source to fit into the conventions.
 
-## Minifying Sources
+## Building Sources
 
-You can use `grunt build` command to minify the source files.
+You can use the `grunt build` command to build source files.
 
-**you should not include the minified source files in the pull request**.
+**You should not include output files in a pull request**.
 
-Minification of the source files will be done when the commit is merged or the new version is released, so please don't include them in the commit. If minified source files are included in the commit, the conflict will easily occur and the commit will not be merged automatically.
+Source files will be built when a commit is merged or a new version is released, so please don't include output files in commits of a pull request. If the output files are included, conflict will easily occur and the pull request can't be merged automatically.
 
-Please make the commit and pull request with changes except `min` directory.
+Basically files below should't be included.
+
+- `min/*`
+- `src/*.css`
 
 ## Submitting pull requests
 
