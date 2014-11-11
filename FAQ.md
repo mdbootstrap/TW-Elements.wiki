@@ -6,5 +6,16 @@ The appearance of the scrollbars are independent of JavaScript, but depends on s
 ### How can I make the scrollbars always visible?
 The reason why it's hidden by default is that `opacity: 0` is used. Please change all references of it to `opacity: 0.6`. If using `.scss`, modify the line `@include opacity(0)` to `@include opacity(0.6)` in the `scrollbar-rail-default` mixin and run `grunt build` to build `.css` and `.min.css` files.
 
+If you're not willing to modify the CSS files but would like to make it always visible, please add following lines anywhere after `perfect-scrollbar.css` is loaded.
+
+```css
+.ps-container > .ps-scrollbar-x-rail,
+.ps-container > .ps-scrollbar-y-rail {
+  opacity: 0.6;
+}
+```
+
+Also, [an example code](https://github.com/noraesae/perfect-scrollbar/blob/master/examples/always-visible.html) may be helpful to see how to achieve it.
+
 ### Scrollbar doesn't show until being scrolled.
 The main reason of this problem is a timing issue. It means that the content is filled after the scrollbar is initialised, usually because of AJAX or another module's asynchronous action. Please check if the content is fully loaded before the scrollbar is initialised. If the content is updated after the initialisation, please call `$('...').perfectScrollbar('update')` to update the geometry of the scrollbars.
