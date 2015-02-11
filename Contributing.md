@@ -8,52 +8,45 @@ This document will introduce something you should know before making some contri
 Email: me@noraesae.net
 
 ## Directory Structure
-Please don't edit files in the `min` subdirectory as they are generated via Grunt. You'll find source code in the `src` subdirectory!
+Please don't edit files in the `out` subdirectory as they are generated via Gulp. You'll find source code in the `src` subdirectory!
 
-`examples` directory is for the example sources. If you have any example with a new feature, please add the example in the directory.
+`examples` directory is for the example sources. If you have any example you want to add with a new feature, please add it in the directory.
 
 ## Code Conventions
 Regarding code style like indentation and whitespace, **follow the conventions you see used in the source already.**
 
 Basically, I try to follow [Douglas Crockford's JavaScript Code Conventions](http://javascript.crockford.com/code.html).
 
-You can check you're coding right with `grunt jshint` for JavaScript and `grunt csslint` for CSS, or just `grunt lint`.
+You can check if your code fits in the convention with `gulp lint`.
 
 ## Getting Started
-First, ensure that you have the latest [Node.js](http://nodejs.org/) and [npm](http://npmjs.org/) installed.
+First, ensure that you have the latest [Node.js](http://nodejs.org/) or [io.js](https://iojs.org) and [npm](http://npmjs.org) installed.
 
-Test that Grunt's CLI is installed by running `grunt --version`.  If the command isn't found, run `npm install -g grunt-cli`.  For more information about installing Grunt, see the Grunt's [getting started guide](http://gruntjs.com/getting-started).
+Test if Gulp CLI is installed by running `gulp --version`.  If the command isn't found, run `npm install -g gulp`.  For more information about installing Gulp, see the Gulp's [Getting Started](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md).
 
-If `grunt-cli` is installed, follow the steps below.
+If `gulp` is installed, follow the steps below.
 
 1. Fork and clone the repo.
-1. Run `npm install` to install all dependencies (including Grunt).
-1. Run `grunt lint` or `grunt build` to check if Grunt works well.
+1. Run `npm install` to install all dev dependencies.
+1. Run `gulp` to check if Gulp works well.
 
-Assuming that you don't see any red, you're ready to go.
+Assuming that you don't see any error, you're ready to go.
 
 ## Linting Sources
 
-You can use `grunt lint` command to lint the source files. If there're warnings with the command, it means that there are something that don't fit into the conventions. Please modify the source to fit into the conventions.
+You can use `gulp lint` command to lint the source files. If there're warnings with the command, it means that there are something that don't fit into the convention. Please modify the source to fit.
 
 ## Building Sources
 
-You can use the `grunt build` command to build source files.
+You can use the `gulp build` command to build source files into output files.
 
-**You should not include output files in a pull request**.
-
-Source files will be built when a commit is merged or a new version is released, so please don't include output files in commits of a pull request. If the output files are included, conflict will easily occur and the pull request can't be merged automatically.
-
-Basically files below should't be included.
-
-- `min/*`
-- `src/*.css`
+If you want to watch the modification and build automatically during development, use the `gulp serve` command. It'll automatically rebuild the code when there's any change in it. It will also reload example pages, which is quite helpful.
 
 ## Submitting pull requests
 
 1. Create a new branch. Working in your `master` branch is okay, but not recommended.
 1. Modify the sources.
-1. Run `grunt lint` to see if the code fit into the code conventions. Repeat steps 2-3 until done.
+1. Run `gulp` to see if the code fit into the code convention and build without an error. Repeat steps 2-3 until done.
 1. Update the documentation to reflect any changes.
 1. Create examples if needed.
 1. Push to your fork and submit a pull request.
