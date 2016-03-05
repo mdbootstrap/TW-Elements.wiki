@@ -1,10 +1,10 @@
 # FAQ
 
 ### How can I change the appearance of the scrollbars?
-The appearance of the scrollbars are independent of JavaScript, but depends on stylesheet. You can freely change the stylesheet as you want. It is highly recommended to use `.scss` instead of `.css`. After modifying `.scss`, please run `grunt build` to build `.css` and `.min.css` files.
+The appearance of the scrollbars are independent of JavaScript, but depends on stylesheet. You can freely change the stylesheet as you want. It is highly recommended to use `.scss` instead of `.css`. After modifying `.scss`, please run `gulp build` to build `.css` and `.min.css` files.
 
 ### How can I make the scrollbars always visible?
-The reason why it's hidden by default is that `opacity: 0` is used. Please change all references of it to `opacity: 0.6`. If using `.scss`, modify the line `@include opacity(0)` to `@include opacity(0.6)` in the `scrollbar-rail-default` mixin and run `grunt build` to build `.css` and `.min.css` files.
+The reason why it's hidden by default is that `opacity: 0` is used. Please change all references of it to `opacity: 0.6`. If using `.scss`, modify the line `@include opacity(0)` to `@include opacity(0.6)` in the `scrollbar-rail-default` mixin and run `gulp build` to build `.css` and `.min.css` files.
 
 If you're not willing to modify the CSS files but would like to make it always visible, please add following lines anywhere after `perfect-scrollbar.css` is loaded.
 
