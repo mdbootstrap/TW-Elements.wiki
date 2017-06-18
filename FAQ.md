@@ -24,6 +24,3 @@ The main reason of this problem is a timing issue. It means that the content is 
 There could be several reasons for this issue. Please check if the plugin is loaded well with a browser inspector tool.
 
 One suggestion is to watch your task runners. Some plugin like [bower_concat](https://github.com/sapegin/grunt-bower-concat) may causes the problem. Please refer to [an issue](https://github.com/noraesae/perfect-scrollbar/issues/362) concerning the case.
-
-### How can I get the horizontal scrollbar to show up both on the top and on the bottom?
------------- PLEASE HELP!
