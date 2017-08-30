@@ -24,3 +24,7 @@ The main reason of this problem is a timing issue. It means that the content is 
 There could be several reasons for this issue. Please check if the plugin is loaded well with a browser inspector tool.
 
 One suggestion is to watch your task runners. Some plugin like [bower_concat](https://github.com/sapegin/grunt-bower-concat) may causes the problem. Please refer to [an issue](https://github.com/noraesae/perfect-scrollbar/issues/362) concerning the case.
+
+### Scrolling children inside perfect-scrollbar
+
+You can natively scroll children inside `perfect-scrollbar` with the mouse-wheel. Scrolling automatically works if the child is a `textarea`. All other elements need to have the `ps-child` class. This is demonstrated in [`/examples/children-native-scroll.html`](examples/children-native-scroll.html).
