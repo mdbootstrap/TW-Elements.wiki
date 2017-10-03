@@ -27,4 +27,4 @@ One suggestion is to watch your task runners. Some plugin like [bower_concat](ht
 
 ### Scrolling children inside perfect-scrollbar
 
-You can natively scroll children inside `perfect-scrollbar` with the mouse-wheel. Scrolling automatically works if the child is a `textarea`. All other elements need to have the `ps-child` class. This is demonstrated in [`/examples/children-native-scroll.html`](examples/children-native-scroll.html).
+You can natively scroll children inside `perfect-scrollbar` with the mouse-wheel. If a child is a `textarea`, `select`, or any other element with a class `ps__child`, scrolling works with `overflow: (scroll|auto)`. If the child should consume regardless of `overflow`, please add a class `ps__child--consume` too.
