@@ -2,3 +2,6 @@ Here are known caveats of perfect-scrollbar. They are basically difficult or nea
 
 - Not work well in `body`, `textarea`, `iframe`, flexbox or any other unusual HTML container
 - Some kind of scrolls are not emulated, such as select-and-drag, middle-click and search
+- As some performance-critical events are listened and handled, there will be some warnings displayed.
+    - `Scroll-linked effects` warning in Firefox
+    - `Passive event violation` warning in Chrome
