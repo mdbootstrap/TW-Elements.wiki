@@ -9,3 +9,4 @@ Here are known caveats of perfect-scrollbar. They are basically difficult or nea
     - https://github.com/utatti/perfect-scrollbar/blob/next/src/handlers/mouse-wheel.js#L74
 - Scrollbars are jumpy in IE11
     - It's because of IE bug concerning synchronous update on scroll properties
+- Scroll anchoring is not supported
