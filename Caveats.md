@@ -5,5 +5,5 @@ Here are known caveats of perfect-scrollbar. They are basically difficult or nea
 - As some performance-critical events are listened and handled, there will be some warnings displayed.
     - `Scroll-linked effects` warning in Firefox
     - `Passive event violation` warning in Chrome
-- Scroll will not work when `<select>` is focused in non-Webkit browsers. #571
+- Scroll will not work when `<select>` is focused in non-Webkit browsers.
     - https://github.com/utatti/perfect-scrollbar/blob/next/src/handlers/mouse-wheel.js#L74
