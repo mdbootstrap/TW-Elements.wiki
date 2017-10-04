@@ -7,3 +7,5 @@ Here are known caveats of perfect-scrollbar. They are basically difficult or nea
     - `Passive event violation` warning in Chrome
 - Scroll will not work when `<select>` is focused in non-Webkit browsers.
     - https://github.com/utatti/perfect-scrollbar/blob/next/src/handlers/mouse-wheel.js#L74
+- Scrollbars are jumpy in IE11
+    - It's because of IE bug concerning synchronous update on scroll properties
