@@ -28,3 +28,12 @@ One suggestion is to watch your task runners. Some plugin like [bower_concat](ht
 ### Scrolling children inside perfect-scrollbar
 
 You can natively scroll children inside `perfect-scrollbar` with the mouse-wheel. If a child can be scrolled, it will be scrolled as usual. If the child should always consume regardless of its overflow, please add a class `ps__child--consume`.
+
+### Error: `perfect_scrollbar_*.default` is not a constructor
+
+perfect-scrollbar provides 2 types of export, one for CommonJS and the other for ES modules. They are specified in `main` and `module` fields in `package.json`, and any build system should tell which script to use. If the error occurs, it may be a build-tool issue. The error can be workarounded with any of followings:
+
+```js
+import * as PerfectScrollbar from 'perfect-scrollbar';
+const PerfectScrollbar = require('perfect-scrollbar');
+```
